@@ -1,4 +1,4 @@
-# FinSage AI – Generative AI with Purpose
+# ArthaAI – Generative AI with Purpose
 
 🚧 Work in Progress 🚧
 
